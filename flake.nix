@@ -2,6 +2,9 @@
   description = "Nixos config flake";
 
   inputs = {
+    umbriel = {
+      url = "github:noctalia-dev/umbriel";
+    };
     dankMaterialShell = {
       url = "github:AvengeMedia/DankMaterialShell";
       inputs.nixpkgs.follows = "nixpkgs";

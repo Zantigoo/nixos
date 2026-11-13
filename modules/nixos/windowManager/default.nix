@@ -1,7 +1,13 @@
 { pkgs, inputs, ... }:
 
 {
+  imports = [ inputs.umbriel.nixosModules.default ];
   nixpkgs.overlays = [ inputs.niri.overlays.niri ];
+
+  programs.umbriel = {
+    enable = true;
+    portalPackage = null;
+  };
 
   programs.niri = {
     enable = true;

@@ -43,6 +43,7 @@
       25565 # Minecraft Server
       42420 # VintageStory
       3456 # OpenWebUI
+      37264 # Hytale
     ];
     allowedTCPPortRanges = [
       {

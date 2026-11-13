@@ -1,9 +1,10 @@
-{...}: {
+{ ... }: {
 
   imports = [
     ./zsh.nix
     ./starship.nix
     ./zellij.nix
+    ./direnv.nix
   ];
 
   # shell aliases

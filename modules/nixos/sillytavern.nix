@@ -9,7 +9,7 @@ let
     listen: true
     # Listen on a specific address, supports IPv4 and IPv6
     listenAddress:
-      ipv4: 192.168.1.100
+      ipv4: 192.168.1.*
       ipv6: '[::]'
     # Enables IPv6 and/or IPv4 protocols. Need to have at least one enabled!
     # - Use option "auto" to automatically detect support

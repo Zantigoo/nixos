@@ -1,4 +1,10 @@
-{inputs, system, pkgs, ...}: {
+{
+  inputs,
+  system,
+  pkgs,
+  ...
+}:
+{
   imports = [
     ../default.nix
     ./sound
@@ -15,21 +21,25 @@
     ./virtualization
     ./printing
     ./sdr
+    ./sillytavern.nix
   ];
 
-#  xdg.mime.defaultApplications = {
-#      "inode/directory" = [ "org.gnome.Nautilus.desktop" ];
-#  };
+  #  xdg.mime.defaultApplications = {
+  #      "inode/directory" = [ "org.gnome.Nautilus.desktop" ];
+  #  };
 
-#system = {
-#     autoUpgrade.enable = true;
-#     autoUpgrade.dates = "weekly";
-#};
-networking.hostName = "Library"; # Define your hostname.
-nix = {
-  
+  #system = {
+  #     autoUpgrade.enable = true;
+  #     autoUpgrade.dates = "weekly";
+  #};
+  networking.hostName = "Library"; # Define your hostname.
+  nix = {
+
     settings = {
-      experimental-features = ["nix-command" "flakes"];
+      experimental-features = [
+        "nix-command"
+        "flakes"
+      ];
       auto-optimise-store = true;
     };
 
@@ -45,12 +55,14 @@ nix = {
     rocmSupport = true;
   };
 
-  fileSystems."/run/media/zantigo/Deep_Storage" = { 
+  fileSystems."/run/media/zantigo/Deep_Storage" = {
     device = "/dev/disk/by-uuid/A09E66D19E669F90";
-    fsType = "ntfs-3g"; 
-    options = [ "rw" "uid=1000"];
+    fsType = "ntfs-3g";
+    options = [
+      "rw"
+      "uid=1000"
+    ];
   };
-  
 
   # enable additional services
 
@@ -66,21 +78,22 @@ nix = {
     hardwareClockInLocalTime = true;
   };
 
-
   security = {
     sudo.extraConfig = "
       Defaults timestamp_timeout=20
     ";
   };
 
-
-  users.users.zantigo.extraGroups = ["adbusers" "dialout"];
+  users.users.zantigo.extraGroups = [
+    "adbusers"
+    "dialout"
+  ];
 
   programs.appimage = {
     enable = true;
     binfmt = true;
   };
-  
+
   virtualisation.waydroid.enable = true;
 
   environment.variables.WLR_NO_HARDWARE_CURSORS = "1";

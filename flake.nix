@@ -39,8 +39,8 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    foundryvtt.url = "github:/nix-foundryvtt/nix-foundryvtt";
     nixos-hardware.url = "github:NixOS/nixos-hardware/master";
-    sheets.url = "github:maaslalani/sheets";
   };
 
   outputs =

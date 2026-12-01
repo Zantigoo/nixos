@@ -10,7 +10,6 @@
     wine-wayland
     winetricks
     protontricks
-    deadlock-mod-manager
 
     # launchers
     cockatrice

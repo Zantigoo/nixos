@@ -31,7 +31,7 @@
   networking.hosts = {
     "192.168.1.99" = [ "3DPrinter.local" ];
     "192.168.1.70" = [ "relic.local" ];
-    "192.168.1.100" = [ "Library.local" ];
+    "192.168.1.100" = [ "library.local" ];
     "192.169.1.99" = [ "3DPrinter.local" ];
   };
 
@@ -44,6 +44,7 @@
       42420 # VintageStory
       3456 # OpenWebUI
       37264 # Hytale
+      8200 # SillyTavern
     ];
     allowedTCPPortRanges = [
       {
